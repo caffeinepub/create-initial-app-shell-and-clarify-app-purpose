@@ -1,0 +1,56 @@
+{
+  "kind": "build_request",
+  "title": "Create initial app shell and clarify app purpose",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a minimal frontend home screen that confirms the project is created and asks the user to specify what app to build (purpose, key features, and target users), using only English user-facing text.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "creat ap"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Running the app shows a single, clear home screen in English.",
+        "The screen includes a short prompt asking what app to create and what features are needed (e.g., 3–5 bullet questions).",
+        "No broken links, placeholder lorem ipsum, or non-English text is shown to end users."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Apply one coherent, creative visual theme across the initial home screen (colors, typography, spacing, and component styling) using Tailwind, avoiding a blue/purple default look.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "creat ap"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The home screen uses a consistent color palette, typography scale, and spacing system.",
+        "The theme is applied consistently to headings, body text, containers, and any buttons/links present.",
+        "The primary styling is not a blue/purple palette unless explicitly requested later."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for any user-facing text.",
+    "Do not edit files in frontend immutablePaths (compose existing UI components instead).",
+    "Backend must remain a single Motoko actor (only add backend work if/when the app requirements are clarified)."
+  ],
+  "nonGoals": [
+    "Implementing specific app features (authentication, data models, CRUD, payments, etc.) before the user specifies what app to build.",
+    "Adding any third-party integrations not requested by the user."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

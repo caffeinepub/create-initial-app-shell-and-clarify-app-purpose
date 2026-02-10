@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no logic.",
+  "feature_evidence.json": "Feature evidence listing implemented features, related files, components, tests, and confidence.",
+  "frontend-file-summaries.txt": "Prewritten summaries of key frontend files and their roles in styling and UI structure.",
+  "frontend/index.css": "Tailwind base layer defining OKLCH design tokens and dark mode variables.",
+  "frontend/index.html": "HTML entry point mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Root React component rendering the HomeScreen.",
+  "frontend/src/components/HomeScreen.tsx": "Home screen UI with project confirmation, four app-planning questions, and styled layout.",
+  "frontend/src/hooks/useActor.ts": "React hook creating and managing a backend actor tied to Internet Identity state.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and hooks for Internet Identity authentication, identity loading, and login flow.",
+  "frontend/src/index.css": "Global Tailwind styles defining a warm terracotta–sage theme with light/dark variants.",
+  "frontend/src/main.tsx": "React entry point setting up QueryClient, InternetIdentityProvider, and rendering App.",
+  "frontend/tailwind.config.js": "Tailwind config extending colors, fonts, radii, shadows, animations, and theme tokens.",
+  "project_state.json": "Project metadata tracking implemented features, state version, and requirements."
+}

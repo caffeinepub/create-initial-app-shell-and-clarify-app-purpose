@@ -1,0 +1,6 @@
+{
+  "frontend/src/index.css": "Global styles with a warm earthy color palette (terracotta and sage) using OKLCH color system, supporting both light and dark modes with consistent design tokens.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom fonts, border radii variations (sm to 2xl), soft shadows, and fade-in animations to support the warm, earthy design system.",
+  "frontend/src/App.tsx": "Root application component that renders the HomeScreen component.",
+  "frontend/src/components/HomeScreen.tsx": "Welcome screen component displaying project confirmation, four key questions about app purpose/features/users/uniqueness in a card grid, CTA section, and footer with attribution."
+}

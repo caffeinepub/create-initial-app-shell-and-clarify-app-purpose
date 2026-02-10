@@ -1,0 +1,55 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-10T07:13:52.363Z",
+  "summary": "REQ-1 and REQ-2 appear implemented via a new HomeScreen with English confirmation + 4 prompt questions and a coherent warm earthy Tailwind theme (terracotta/sage). However, the diff also adds authentication/actor-related hooks (Internet Identity, react-query actor creation) and supporting libraries/config that were not requested and may conflict with the stated non-goals.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication context/provider and related login/logout state management added",
+      "reason": "BuildRequest explicitly lists authentication as a non-goal until app purpose is clarified; no auth was requested.",
+      "evidence": [
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/main.tsx"
+      ]
+    },
+    {
+      "description": "Backend actor creation hook with identity-aware actor selection and react-query cache invalidation/refetch logic",
+      "reason": "Not requested by REQ-1/REQ-2; introduces backend/agent interaction patterns before requirements are clarified.",
+      "evidence": [
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Addition of @tanstack/react-query QueryClient/Provider infrastructure",
+      "reason": "Not requested by REQ-1/REQ-2; adds extra app infrastructure beyond the minimal home screen shell.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Introduction of icon library usage (lucide-react) in the initial HomeScreen UI",
+      "reason": "Not requested; adds a third-party UI dependency beyond the minimal shell requirements.",
+      "evidence": [
+        "frontend/src/components/HomeScreen.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/HomeScreen.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

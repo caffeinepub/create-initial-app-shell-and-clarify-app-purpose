@@ -1,0 +1,59 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Initial app shell: themed home screen with app-purpose prompt",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement a single English home screen that confirms the project runs and prompts the user to specify the app purpose, key features, and target users.",
+      "acceptanceCriteria": [
+        "Running the app shows a single, clear home screen in English.",
+        "The screen includes a short prompt asking what app to create and what features are needed (e.g., 3–5 bullet questions).",
+        "No broken links, placeholder lorem ipsum, or non-English text is shown to end users."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the app root component rendered by frontend/src/main.tsx that displays a single home screen with: (1) a clear confirmation the project is created/running, and (2) a short set of 3–5 bullet questions asking the user to describe app purpose, key features, and target users. Ensure all user-facing text is English and avoid placeholder/lorem ipsum."
+        },
+        {
+          "path": "frontend/src/components/HomeScreen.tsx",
+          "operation": "create",
+          "description": "Create a focused HomeScreen component used by App.tsx to keep the home UI simple and readable (headline, short intro, bullet questions). Ensure no links are present unless they work and are required."
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Verify the App import resolves correctly after adding frontend/src/App.tsx (and adjust import path only if necessary) so the app reliably renders the single home screen."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Apply a coherent Tailwind-based visual theme (non-blue/purple) to the home screen with consistent palette, typography, and spacing.",
+      "acceptanceCriteria": [
+        "The home screen uses a consistent color palette, typography scale, and spacing system.",
+        "The theme is applied consistently to headings, body text, containers, and any buttons/links present.",
+        "The primary styling is not a blue/purple palette unless explicitly requested later."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add Tailwind directives and define a cohesive, creative theme using CSS variables (used by Tailwind config) with a non-blue/purple primary palette (e.g., warm/earthy or green/orange), plus consistent base typography and spacing defaults. Keep all user-facing text English."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust/extend Tailwind theme configuration to support the chosen non-blue/purple visual theme consistently (e.g., fontFamily, radii, and any color token expectations that map to CSS variables), ensuring styling remains coherent across headings, body text, containers, and interactive elements."
+        },
+        {
+          "path": "frontend/src/components/HomeScreen.tsx",
+          "operation": "modify",
+          "description": "Apply the theme via Tailwind classes to ensure consistent layout spacing, typography scale, and component styling (container, headings, body copy, and any buttons/CTAs if present) without default blue/purple emphasis."
+        }
+      ]
+    }
+  ]
+}
